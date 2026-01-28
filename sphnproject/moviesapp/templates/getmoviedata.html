@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <ul>
+        {% for i in movie %}
+        <li>
+            <h2>Movie Data</h2>
+            <p>Movie Name: {{ i.moviename }}</p>
+            <p>Hero Name: {{ i.hero }}</p>
+            <p>Heroine Name: {{ i.heroine }}</p>
+            <p>Rating: {{ i.rating }}</p>
+            <p>Release Date: {{ i.releasedate }}</p>
+            <img src="{{ i.img }}" alt="Movie Poster" width="200">
+        </li>
+        {% endfor %}
+    </ul>
+
+</body>
+
+</html>
